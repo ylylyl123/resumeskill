@@ -1,0 +1,12 @@
+.DS_Store
+._*
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.xdv
+__pycache__/
+
+# PDF 可按需本地生成，不默认入库
+*.pdf
